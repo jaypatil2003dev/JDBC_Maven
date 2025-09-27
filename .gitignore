@@ -1,0 +1,11 @@
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
